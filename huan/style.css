@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+header{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    color:#ff2d55;
+    font-size:32px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff2d55;
+}
+
+.banner{
+    height:550px;
+    background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600") center center/cover no-repeat;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:80px;
+}
+
+.overlay h1{
+    font-size:60px;
+}
+
+.overlay p{
+    font-size:22px;
+    margin:20px 0;
+    max-width:600px;
+}
+
+.overlay button{
+    width:180px;
+    height:50px;
+    border:none;
+    background:#ff2d55;
+    color:white;
+    font-size:18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.movies{
+    padding:60px;
+}
+
+.movies h2{
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b1b1b;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    margin:15px;
+}
+
+.card button{
+    width:80%;
+    height:45px;
+    display:block;
+    margin:15px auto 25px;
+    background:#ff2d55;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#000;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.overlay{
+    padding:30px;
+}
+
+.overlay h1{
+    font-size:36px;
+}
+
+.overlay p{
+    font-size:18px;
+}
+
+.movies{
+    padding:25px;
+}
+
+}
